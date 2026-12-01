@@ -1,0 +1,27 @@
+{
+  "run_id": "1796095612122-acymdr",
+  "mode": "games_only",
+  "generated_at": 1796095637.4756072,
+  "error": null,
+  "games_by_sport": {
+    "NFL": [],
+    "MLB": [],
+    "NCAAF": [
+      "Indiana @ UCLA",
+      "Jacksonville State @ Liberty",
+      "Louisiana Tech @ Georgia Southern",
+      "North Dakota State @ New Mexico",
+      "North Texas @ UTSA",
+      "San Diego State @ Boise State",
+      "Texas @ Georgia",
+      "Texas Tech @ Utah",
+      "Toledo @ Buffalo",
+      "Wake Forest @ Miami (FL)"
+    ],
+    "NHL": [],
+    "NBA": [],
+    "WNBA": [],
+    "NCAAB": []
+  },
+  "errors": []
+}
