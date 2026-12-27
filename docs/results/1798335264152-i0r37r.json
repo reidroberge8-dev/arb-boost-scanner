@@ -1,0 +1,53 @@
+{
+  "run_id": "1798335264152-i0r37r",
+  "mode": "games_only",
+  "generated_at": 1798335282.849518,
+  "error": null,
+  "games_by_sport": {
+    "NFL": [
+      "49ers @ Chiefs",
+      "Browns @ Ravens",
+      "Buccaneers @ Falcons",
+      "Cardinals @ Saints",
+      "Chargers @ Dolphins",
+      "Giants @ Lions",
+      "Jaguars @ Cowboys",
+      "Panthers @ Steelers",
+      "Patriots @ Jets",
+      "Titans @ Raiders"
+    ],
+    "MLB": [],
+    "NCAAF": [
+      "Army @ Virginia Tech",
+      "BYU @ Georgia",
+      "Baylor @ Missouri",
+      "Duke @ Arizona",
+      "East Carolina @ South Carolina",
+      "Florida @ Nebraska",
+      "Houston @ Oregon",
+      "Iowa @ Notre Dame",
+      "Iowa State @ LSU",
+      "Louisville @ Auburn",
+      "Memphis @ Louisiana Tech",
+      "Miami (FL) @ Utah",
+      "Ohio @ North Dakota State",
+      "Oklahoma @ Wisconsin",
+      "Oklahoma State @ Clemson",
+      "Penn State @ Kentucky",
+      "SMU @ UCLA",
+      "Texas @ Wake Forest",
+      "USC @ Ole Miss"
+    ],
+    "NHL": [
+      "Canucks @ Flames",
+      "Golden Knights @ Sharks",
+      "Mammoth @ Kings"
+    ],
+    "NBA": [
+      "Grizzlies @ Clippers"
+    ],
+    "WNBA": [],
+    "NCAAB": []
+  },
+  "errors": []
+}
